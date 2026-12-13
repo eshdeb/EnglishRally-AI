@@ -1,0 +1,38 @@
+Master section,Requirement,Status,Evidence or gap
+1,Overall objective,Partial,"Working free practice, optional local turn-based model adapter; no full real-time AI"
+2,UI,Partial,"Responsive adult dashboard, settings, keyboard controls; independent accessibility audit pending"
+3,CEFR curriculum,Partial,20 introductory lessons Pre-A1 to B2; no C1/C2
+4,Diagnostic,Partial,"15 question sample, skip and skill results; no adaptive placement or persisted resume"
+5,Live AI teacher,Requires configuration,"Local Ollama turn-based integration, no realtime audio streaming; not exercised"
+6,Teaching behaviour,Requires configuration,System instructions and style choices; quality not independently tested
+7,Error correction,Partial,Explicit rule checker; local AI free-text correction requires model
+8,Pronunciation,Partial,8 minimal pairs and playback/recording; no specialist score
+9,Speaking,Partial,20 open prompts; no validated assessment
+10,Listening,Partial,20 passages with questions and synthetic audio
+11,Reading,Partial,"20 texts with questions and word meanings, not word-synchronised"
+12,Writing,Partial,"20 prompts, models, rule feedback, optional local AI"
+13,Grammar,Partial,20 targets and objective questions
+14,Vocabulary,Partial,"80 entries, save dictionary, recall; no complete library"
+15,Role-play,Partial,20 guided prompts; genuine conversation requires local model
+16,Employment,Partial,Work topic selection; no job document upload
+17,Visual English,Not implemented,No camera or image upload
+18,Amharic,Requires configuration,"Local AI style requests optional Amharic help, no verified bilingual library"
+19,Adaptive memory,Partial,"Local evidence and due queue, session-only AI history"
+20,Mistakes,Partial,"Confirmed quiz errors and accepted rules, review schedule for quizzes"
+21,Daily plans,Partial,Configurable routine and next incomplete lesson; limited adaptation
+22,Assessments,Partial,"Sample check, counts and CSV; not accredited"
+23,Universal AI helper,Partial,"Local model teacher and draft correction, not everywhere"
+24,British English,Partial,Original UK contexts and en-GB synthetic clips; review needed
+25,Accessibility,Partial,"Responsive, text scale, dark mode, focus styles; WCAG not certified"
+26,Modes,Partial,"Free/local AI/offline implemented, offline verification blocked"
+27,Architecture,Partial,"Vanilla JS, localStorage, private Python backend; no cloud sync"
+28,Cost controls,Partial,No paid provider or daily cap; one concurrent request; no billing system
+29,Privacy/security,Partial,"Local data, export/delete, permission controls; formal review outstanding"
+30,Devices/PWA,Awaiting verification,"Manifest, worker, mobile UI; real devices not tested"
+31,Updates,Awaiting verification,Version and update banner; real update not tested
+32,GitHub,Awaiting verification,"Root-ready source, CI and deployment instructions; not deployed"
+33,Commercial,Not implemented,"Personal-use pilot, no subscriptions or tutor dashboards"
+34,QA,Partial,"Static and DOM smoke passed; HTTP blocked, CI not run"
+35,Phases,Partial,"Scope matrix provided, remaining features explicit"
+36,Deliverables,Partial,"Source and web ZIP, content and docs; no verified QR or full specialist reports"
+37,Final instruction,Partial,Working free modules and genuine configurable adapter; not full implementation

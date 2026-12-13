@@ -1,0 +1,25 @@
+name: EnglishRally checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python tests/static_check.py
+      - run: python -m pip install playwright==1.64.1
+      - run: python -m playwright install --with-deps ${{ matrix.browser }}
+      - run: python tests/browser.py
+        env:
+          ER_BROWSER: ${{ matrix.browser }}
